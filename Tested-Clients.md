@@ -1,7 +1,7 @@
 
 ## Works
 
-Test so far is epub and cbz file, can they be:
+Test so far is epub and cbz files, each in a sub directory. Can they be:
 
   * seen
   * downloaded
@@ -12,9 +12,11 @@ Apps:
 
   * https://librera.mobi/wiki/faq/working-with-opds-online-catalogs/
   * Alreader - epub fine - can see CBZ but won't download
-  * FBreader - epub fine - can see CBZ but won't download
+  * FBreader - epub fine - can see CBZ but won't download (maybe a pro feature?
   * https://play.google.com/store/apps/details?id=com.obreey.reader  - epub fine - can see CBZ but won't download
   * PageTurner - only supports epub
+  * https://play.google.com/store/apps/details?id=org.kill.geek.bdviewer only supports CBx, can see it but download/view doesn't work
+  * :exclamation: https://play.google.com/store/apps/details?id=com.flyersoft.moonreader can see folders but then claims can not resolve host. Looks like it is expecting fully qualified path
 
 ## Errors
 
