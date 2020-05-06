@@ -4,8 +4,9 @@
 Test so far is epub and cbz file
 
   * https://librera.mobi/wiki/faq/working-with-opds-online-catalogs/
-  * Alreader - epub fine - CBZ can see it won't download
-  * FBreader - epub fine - CBZ can see it won't download
+  * Alreader - epub fine - can see CBZ but won't download
+  * FBreader - epub fine - can see CBZ but won't download
+  * https://play.google.com/store/apps/details?id=com.obreey.reader  - epub fine - can see CBZ but won't download
   * PageTurner - only supports epub
 
 ## Errors
