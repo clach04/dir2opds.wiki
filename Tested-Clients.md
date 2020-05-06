@@ -12,8 +12,8 @@ Test so far is epub and cbz file
 
 Assume no detail in the error message unless documented otherwise
 
-  * Perfect Viewer
-  * https://github.com/Utazukin/Ichaival
+  * Perfect Viewer - crashes, doesn't even attempt to open server
+  * https://github.com/Utazukin/Ichaival - claims invalid URL, doesn't even attempt to open server
   * https://github.com/sethchhim/Kuboo - looking for a non-OPDS server
 
 ## Untest
