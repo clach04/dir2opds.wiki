@@ -1,0 +1,23 @@
+
+## Works
+
+Test so far is epub and cbz file
+
+  * https://librera.mobi/wiki/faq/working-with-opds-online-catalogs/
+  * Alreader - epub fine - CBZ can see it won't download
+  * FBreader - epub fine - CBZ can see it won't download
+  * PageTurner - only supports epub
+
+## Errors
+
+Assume no detail in the error message unless documented otherwise
+
+  * Perfect Viewer
+  * https://github.com/Utazukin/Ichaival
+  * https://github.com/sethchhim/Kuboo - looking for a non-OPDS server
+
+## Untest
+
+  * https://sugoi.gitbook.io/lanraragi/advanced-usage/external-readers#generic-opds-readers
+  * https://komga.org/clients/opds.html
+
