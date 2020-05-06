@@ -1,7 +1,14 @@
 
 ## Works
 
-Test so far is epub and cbz file
+Test so far is epub and cbz file, can they be:
+
+  * seen
+  * downloaded
+
+dir2opds does NOT support search.
+
+Apps:
 
   * https://librera.mobi/wiki/faq/working-with-opds-online-catalogs/
   * Alreader - epub fine - can see CBZ but won't download
@@ -11,11 +18,13 @@ Test so far is epub and cbz file
 
 ## Errors
 
+TODO log access to server
+
 Assume no detail in the error message unless documented otherwise
 
-  * Perfect Viewer - crashes, doesn't even attempt to open server
-  * https://github.com/Utazukin/Ichaival - claims invalid URL, doesn't even attempt to open server
-  * https://github.com/sethchhim/Kuboo - looking for a non-OPDS server
+  * Perfect Viewer - crashes
+  * https://github.com/Utazukin/Ichaival - claims invalid URL
+  * https://github.com/sethchhim/Kuboo - looking for a non-OPDS server (seen in access logs `/all?groupByFolder=true` and `/all?groupByFolder=true`)
 
 ## Untest
 
