@@ -13,12 +13,12 @@ NOTE need comics branch https://github.com/clach04/dir2opds/blob/comic/main.go
 Apps:
 
   * https://librera.mobi/wiki/faq/working-with-opds-online-catalogs/
-  * Alreader - epub fine - can see CBZ but won't download
-  * FBreader - epub fine - can see CBZ but won't download (maybe a pro feature?
+  * Alreader - epub fine - no comic support, can see CBZ but won't download
+  * FBreader - epub fine - CBZ download expects specific time type
   * https://play.google.com/store/apps/details?id=com.obreey.reader  - epub fine - can see CBZ but won't download
   * PageTurner - only supports epub
   * https://play.google.com/store/apps/details?id=org.kill.geek.bdviewer only supports CBx, can see it but download/view doesn't work properly, it knows how many pages there are but view is corrupted - NOTE this maybe due to the test black and white images used in test comic (Elf Receiver Radio-Craft August 1936.cbz from https://www.contrapositivediary.com/?p=1197)?
-  * :exclamation: https://play.google.com/store/apps/details?id=com.flyersoft.moonreader can see folders but then claims can not resolve host unless href is served with fully qualified URL (protocol, host, port, path)
+  * https://play.google.com/store/apps/details?id=com.flyersoft.moonreader expects href with with fully qualified URL (protocol, host, port, path)
 
 ## Errors
 
