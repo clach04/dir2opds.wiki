@@ -8,6 +8,8 @@ Test so far is epub and cbz files, each in a sub directory. Can they be:
 
 dir2opds does NOT support search.
 
+NOTE need comics branch https://github.com/clach04/dir2opds/blob/comic/main.go
+
 Apps:
 
   * https://librera.mobi/wiki/faq/working-with-opds-online-catalogs/
