@@ -32,8 +32,6 @@ Assume no detail in the error message unless documented otherwise
 
 ## Untested
 
-Todo Pocket Book again
-
 Wikipedia listed clients
 
   * https://sugoi.gitbook.io/lanraragi/advanced-usage/external-readers#generic-opds-readers
