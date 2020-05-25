@@ -4,6 +4,8 @@ Welcome to the dir2opds wiki!
 | ------- | ---- | --- | --- | ----------- | ----------- | ----------- | ------------ | ----- |
 | Alreader | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: |    :x:       |   :x:        | https://play.google.com/store/apps/details?id=com.neverland.alreader&hl=en_US | No comic support |
 | FBreader | :heavy_check_mark: | :heavy_check_mark: | :question: | :heavy_check_mark: |    :heavy_check_mark:       |   :question:        | https://fbreader.org/ | CBZ download expects specific mime type |
+| PageTurner | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: |    :x:       |   :x:        | http://www.pageturner-reader.org/ | No comic support |
+
 
 |         |      |     |     |             |             |             |              |
 
