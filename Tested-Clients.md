@@ -18,7 +18,7 @@ TODO log access to server - use new `-debug` flag to see all access
 
 Assume no detail in the error message unless documented otherwise
 
-  * Perfect Viewer - crashes
+  * Perfect Viewer - crashes, crash reports submitted
   * https://github.com/Utazukin/Ichaival - claims invalid URL, does not appear to even attempt to open
   * https://github.com/sethchhim/Kuboo - looking for a non-OPDS server (seen in access logs `/all?groupByFolder=true` and `/all?groupByFolder=true`)
 
