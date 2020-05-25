@@ -11,7 +11,7 @@ Also see https://github.com/clach04/dir2opds/wiki/Tested-Clients
 | [Librera](https://librera.mobi/wiki/faq/working-with-opds-online-catalogs/) | :heavy_check_mark: | :heavy_check_mark: | :question: | :heavy_check_mark: |    :heavy_check_mark:       |   :question:         | unsure about CBR | 
 | [Moon+ Reader](https://play.google.com/store/apps/details?id=com.flyersoft.moonreader) | :heavy_check_mark: | :heavy_check_mark: | :question: | :heavy_check_mark: |    :heavy_check_mark:       |   :question:         | expects correctly URL escaped full path | 
 | [PageTurner](http://www.pageturner-reader.org/) | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: |    :x:       |   :x:         | No comic support |
-| [Perfect Viewer]https://play.google.com/store/apps/details?id=com.rookiestudio.perfectviewer) | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |    :exclamation:       |   :question:         | can see CBZ but crashes. Crash report submitted |
+| [Perfect Viewer](https://play.google.com/store/apps/details?id=com.rookiestudio.perfectviewer) | :x: | :heavy_check_mark: | :heavy_check_mark: | :x: |    :exclamation:       |   :question:         | can see CBZ but crashes. Crash report submitted |
 | [PocketBook reader](https://play.google.com/store/apps/details?id=com.obreey.reader) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |    :x:       |   :x:         | can see CBZ but won't download, opened support case unclear if this will change |
 
 
