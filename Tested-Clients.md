@@ -8,7 +8,7 @@ Test so far is epub and cbz files, each in a sub directory. Can they be:
 
 dir2opds does NOT support search.
 
-NOTE need comics branch https://github.com/clach04/dir2opds/blob/comic/main.go
+NOTE for Microsoft Windows see https://github.com/dubyte/dir2opds/issues/7
 
 Apps:
 
@@ -22,12 +22,12 @@ Apps:
 
 ## Errors
 
-TODO log access to server
+TODO log access to server - use new `-debug` flag to see all access
 
 Assume no detail in the error message unless documented otherwise
 
   * Perfect Viewer - crashes
-  * https://github.com/Utazukin/Ichaival - claims invalid URL
+  * https://github.com/Utazukin/Ichaival - claims invalid URL, does not appear to even attempt to open
   * https://github.com/sethchhim/Kuboo - looking for a non-OPDS server (seen in access logs `/all?groupByFolder=true` and `/all?groupByFolder=true`)
 
 ## Untested
