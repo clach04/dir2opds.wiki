@@ -1,4 +1,6 @@
-Apps tested with dir2opds (mostly Android)
+Apps tested with dir2opds (mostly Android).
+
+Also see https://github.com/clach04/dir2opds/wiki/Tested-Clients
 
 | reader | epub | cbz | cbr | OPDS-epub | OPDS-cbz | OPDS-cbr | Notes |
 | ------- | ---- | --- | --- | ----------- | ----------- | ----------- | ----- |
@@ -13,3 +15,5 @@ Apps tested with dir2opds (mostly Android)
 
 
 |         |      |     |     |             |             |             |              |
+
+Also see https://github.com/clach04/dir2opds/wiki/Tested-Clients
