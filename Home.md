@@ -9,7 +9,7 @@ Apps tested with dir2opds (mostly Android)
 | [Librera](https://librera.mobi/wiki/faq/working-with-opds-online-catalogs/) | :heavy_check_mark: | :heavy_check_mark: | :question: | :heavy_check_mark: |    :heavy_check_mark:       |   :question:         | unsure about CBR | 
 | [Moon+ Reader](https://play.google.com/store/apps/details?id=com.flyersoft.moonreader) | :heavy_check_mark: | :heavy_check_mark: | :question: | :heavy_check_mark: |    :heavy_check_mark:       |   :question:         | expects correctly URL escaped full path | 
 | [PageTurner](http://www.pageturner-reader.org/) | :heavy_check_mark: | :x: | :x: | :heavy_check_mark: |    :x:       |   :x:         | No comic support |
-|| [PocketBook reader](https://play.google.com/store/apps/details?id=com.obreey.reader) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |    :x:       |   :x:         | can see CBZ but won't download, opened support case unclear if this will change |
+| [PocketBook reader](https://play.google.com/store/apps/details?id=com.obreey.reader) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |    :x:       |   :x:         | can see CBZ but won't download, opened support case unclear if this will change |
 
 
 |         |      |     |     |             |             |             |              |
